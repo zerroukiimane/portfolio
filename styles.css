@@ -368,10 +368,10 @@ nav .right a span {
 
 .certifications-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 390px));
+  grid-template-columns: repeat(auto-fit, minmax(300px, 380px));
   justify-content: center;
   gap: 28px;
-  max-width: 840px;
+  max-width: 1240px;
   margin: 0 auto;
 }
 
@@ -425,6 +425,14 @@ nav .right a span {
   border-radius: 20px;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
   letter-spacing: 0.5px;
+}
+
+.cert-badge.cert-badge-red {
+  background: linear-gradient(135deg, #dc2626 0%, #991b1b 100%);
+}
+
+.cert-issuer.cert-issuer-red {
+  color: #ef4444;
 }
 
 .cert-content {
